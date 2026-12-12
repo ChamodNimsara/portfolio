@@ -9,7 +9,7 @@ addEventListener('scroll', () => hd.classList.toggle('solid', scrollY > 40), { p
 
 // small depth on the hero: the word and the photo drift apart with the mouse
 const giant = document.getElementById('giant'), me = document.getElementById('me');
-if (matchMedia('(pointer: fine) and (min-width: 901px) and (prefers-reduced-motion: no-preference)').matches) {
+if (giant && me && matchMedia('(pointer: fine) and (min-width: 901px) and (prefers-reduced-motion: no-preference)').matches) {
   addEventListener('pointermove', e => {
     const x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5;
     giant.style.transform = `translate(${x * -26}px, ${y * -14}px)`;

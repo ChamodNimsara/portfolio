@@ -18,7 +18,8 @@ npx vercel --prod
 
 ## When you edit
 
-- JavaScript goes in `site.js`. The Content-Security-Policy in `vercel.json` blocks inline scripts.
+- CSS goes in `site.css`, JavaScript in `site.js`; both pages (`index.html`, `anylk.html`) share them. The Content-Security-Policy in `vercel.json` blocks inline scripts.
+- Fonts are self-hosted in `fonts/` (latin subsets, SIL OFL). Do not link Google Fonts again: the policy blocks it.
 - A new outside source (font, image host, embed) must be added to that policy, or the browser blocks it.
-- After a content change, update `<lastmod>` in `sitemap.xml`, `dateModified` in the JSON-LD in `index.html`, and `llms.txt` if the facts changed.
-- `img/share.jpg` is the link preview image (1200 x 630). It is a screenshot of the hero, so take it again when the hero changes.
+- After a content change, update `<lastmod>` in `sitemap.xml`, `dateModified` in the JSON-LD of the changed page, and `llms.txt` if the facts changed.
+- `img/share.jpg` and `img/share_anylk.jpg` are the link preview images (1200 x 630), screenshots of each page's top. Take them again when that part changes.

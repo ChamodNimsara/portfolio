@@ -15,11 +15,19 @@ Website: https://www.chamodnimsara.com/
 - Store launch: Google Play Console and App Store review, CI builds with Codemagic.
 - Design and video: flyers, posters and social media kits in English and Sinhala, short vertical promo videos.
 
+## Services
+
+- Flutter app development: Android and iOS apps from one codebase, with backend, payments and maps. Contact by email for a quote.
+- App Store and Google Play launch: publishing Flutter apps on both stores and fixing review rejections. Available on Fiverr: https://www.fiverr.com/chamod_n_dev
+- AI features: chat assistants on the Gemini API for apps and websites. Available on Fiverr.
+- Design and video: flyers, social media kits and short promo videos in English and Sinhala.
+
 ## Work
 
-- [ANYLK](https://www.anylk.com): travel app for Sri Lanka. Visitors plan a road trip with a local driver, or rent a vehicle and drive themselves. Wallet, live trip tracking and an AI assistant. Android and iOS.
-- ANYLK Partner: app for drivers and rental shops. Trip offers with the route and price up front, rental records, earnings and payouts to the bank. Android and iOS.
-- ANYLK Admin: web console for the operations team. Approvals, financials, disputes and pricing, behind fine-grained permissions. Flutter Web.
+- [ANYLK case study](https://www.chamodnimsara.com/anylk): how the three ANYLK apps were designed and built.
+- [ANYLK](https://www.anylk.com): travel app for Sri Lanka. Visitors plan a road trip with a local driver, or rent a vehicle and drive themselves. Wallet, live trip tracking and an AI assistant. Android and iOS: [Google Play](https://play.google.com/store/apps/details?id=com.anylk.app), [App Store](https://apps.apple.com/lk/app/id6792315110).
+- ANYLK Partner: app for drivers and rental shops. Trip offers with the route and price up front, rental records, earnings and payouts to the bank. Android and iOS: [Google Play](https://play.google.com/store/apps/details?id=com.anylk.partners), [App Store](https://apps.apple.com/lk/app/anylk-partner/id6792315409).
+- ANYLK Admin: web console for the operations team. Partner approvals, bookings, disputes and app settings, with role-based access. Flutter Web.
 - All three ANYLK apps come from one Flutter codebase, designed and built by Chamod.
 - [AI Chatbot](https://ai-chatbot-psi-fawn-17.vercel.app/): chat assistant on the Gemini API with file attachments, deployed on Vercel.
 - LankaZon (in progress): online marketplace with shopper, seller and admin sides. React, Tailwind, Express, MySQL.

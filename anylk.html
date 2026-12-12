@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ANYLK case study: a Flutter travel app for Sri Lanka — Chamod Nimsara</title>
+<meta name="description" content="How Chamod Nimsara designed and built ANYLK: a traveller app, a partner app for drivers and rental shops, and an admin console, from one Flutter codebase. Live on Google Play and the App Store.">
+<meta name="author" content="Chamod Nimsara">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0a0506">
+<link rel="canonical" href="https://www.chamodnimsara.com/anylk">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Chamod Nimsara">
+<meta property="og:url" content="https://www.chamodnimsara.com/anylk">
+<meta property="og:title" content="ANYLK case study: a Flutter travel app for Sri Lanka">
+<meta property="og:description" content="A traveller app, a partner app and an admin console from one Flutter codebase. Designed and built by Chamod Nimsara.">
+<meta property="og:image" content="https://www.chamodnimsara.com/img/share_anylk.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ANYLK case study by Chamod Nimsara">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://www.chamodnimsara.com/anylk",
+  "name": "ANYLK case study: a Flutter travel app for Sri Lanka",
+  "dateModified": "2026-12-13",
+  "author": { "@type": "Person", "@id": "https://www.chamodnimsara.com/#person", "name": "Chamod Nimsara", "url": "https://www.chamodnimsara.com/" },
+  "about": [
+    {
+      "@type": "MobileApplication",
+      "name": "ANYLK: Sri Lanka Travel",
+      "operatingSystem": "Android, iOS",
+      "applicationCategory": "TravelApplication",
+      "url": "https://www.anylk.com",
+      "sameAs": ["https://play.google.com/store/apps/details?id=com.anylk.app", "https://apps.apple.com/lk/app/id6792315110"]
+    },
+    {
+      "@type": "MobileApplication",
+      "name": "ANYLK Partner",
+      "operatingSystem": "Android, iOS",
+      "applicationCategory": "BusinessApplication",
+      "url": "https://www.anylk.com",
+      "sameAs": ["https://play.google.com/store/apps/details?id=com.anylk.partners", "https://apps.apple.com/lk/app/anylk-partner/id6792315409"]
+    }
+  ]
+}
+</script>
+<link rel="preload" href="/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="/">CHAMOD NIMSARA</a>
+  <nav><a href="/#work">Work</a><a href="/#services">Services</a><a href="/#studio">Design</a><a href="/#about">About</a><a href="/#contact">Contact</a></nav>
+  <span class="yr">2026</span>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</header>
+
+<main>
+  <section class="cs-hero">
+    <span class="eyebrow">CASE STUDY</span>
+    <h1 class="anton">ANY<em>LK</em></h1>
+    <p class="lead">Sri Lanka by road, in one app. Visitors plan a road trip with a local driver, or rent a vehicle and drive themselves. I designed and built the whole product: two store apps, an admin console and the backend behind them.</p>
+    <div class="facts">
+      <div><small>ROLE</small><span>Founder, design and development</span></div>
+      <div><small>APPS</small><span>Traveller, Partner, Admin</span></div>
+      <div><small>PLATFORMS</small><span>Android, iOS and web</span></div>
+      <div><small>STATUS</small><span>Live on Google Play and the App Store</span></div>
+    </div>
+    <div class="stores">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.anylk.app" target="_blank" rel="noopener">ANYLK on Google Play</a>
+      <a class="btn" href="https://apps.apple.com/lk/app/id6792315110" target="_blank" rel="noopener">ANYLK on the App Store</a>
+      <a class="btn line" href="https://play.google.com/store/apps/details?id=com.anylk.partners" target="_blank" rel="noopener">Partner on Google Play</a>
+      <a class="btn line" href="https://apps.apple.com/lk/app/anylk-partner/id6792315409" target="_blank" rel="noopener">Partner on the App Store</a>
+      <a class="btn line" href="https://www.anylk.com" target="_blank" rel="noopener">anylk.com</a>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="head rv"><div><span class="eyebrow">THE IDEA</span><h2 class="anton">Plan it before<br><em>you land.</em></h2></div></div>
+    <p class="cs-text rv">Many visitors come to Sri Lanka for the first time and want the trip settled before they arrive: who drives, which vehicle, and what it costs. Finding a driver or a rental shop they can trust often takes a long chain of messages, and prices are hard to compare.</p>
+    <p class="cs-text rv">ANYLK puts the plan, the vehicle and the price in one place for the traveller. On the other side, drivers and rental shops get their own app to take bookings, and a small operations team runs everything from a web console.</p>
+  </section>
+
+  <section class="block">
+    <div class="head rv"><div><span class="eyebrow">SCREENS</span><h2 class="anton">From the <em>apps.</em></h2></div><p>Real screens from the store builds, with demo accounts.</p></div>
+    <div class="shots rv">
+      <figure><img src="img/anylk_home.webp" alt="ANYLK home: travel with a driver or drive yourself" loading="lazy" width="720" height="1479"><figcaption>Choose: with a driver or drive yourself</figcaption></figure>
+      <figure><img src="img/anylk_plan.webp" alt="Plan Your Tour map with places across Sri Lanka" loading="lazy" width="720" height="1479"><figcaption>Tap the places you want to see</figcaption></figure>
+      <figure><img src="img/anylk_schedule.webp" alt="Plan Schedule screen with start date, pickup time and time at each place" loading="lazy" width="720" height="1479"><figcaption>Set the time at each stop</figcaption></figure>
+      <figure><img src="img/anylk_ai.webp" alt="ANYLK AI chat answering a question about self-drive rentals" loading="lazy" width="720" height="1479"><figcaption>Quick answers from ANYLK AI</figcaption></figure>
+      <figure><img src="img/partner_home.webp" alt="ANYLK Partner home with the driver online" loading="lazy" width="720" height="1479"><figcaption>Partner app: go online for trips</figcaption></figure>
+      <figure><img src="img/partner_earnings.webp" alt="ANYLK Partner earnings screen" loading="lazy" width="720" height="1479"><figcaption>Partner app: trips and earnings</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="head rv"><div><span class="eyebrow">WHAT I BUILT</span><h2 class="anton">Three apps,<br><em>one codebase.</em></h2></div></div>
+    <div class="cs-apps">
+      <div class="rv"><h3>ANYLK</h3><small>TRAVELLER · ANDROID + iOS</small>
+        <ul>
+          <li>Plan a road trip of one or more days by tapping places on a map</li>
+          <li>Pick the start date, pickup time and hours at each stop</li>
+          <li>Compare vehicles and see the price before booking</li>
+          <li>Book a nearby driver for a shorter ride</li>
+          <li>Self-drive rentals with licence and ID checks</li>
+          <li>Wallet, live trip tracking and an SOS button</li>
+          <li>ANYLK AI for quick answers</li>
+        </ul></div>
+      <div class="rv"><h3>ANYLK Partner</h3><small>DRIVERS + RENTAL SHOPS · ANDROID + iOS</small>
+        <ul>
+          <li>Sign-up with document checks</li>
+          <li>Drivers see the route, dates and price before they accept</li>
+          <li>Online and offline switch with live GPS</li>
+          <li>Trips and earnings for today and this month</li>
+          <li>Payouts to a bank account</li>
+          <li>Rental shops record each booking with vehicle photos</li>
+          <li>Labels in English and Sinhala</li>
+        </ul></div>
+      <div class="rv"><h3>ANYLK Admin</h3><small>OPERATIONS · WEB</small>
+        <ul>
+          <li>Partner approvals and document review</li>
+          <li>Bookings, disputes and refunds</li>
+          <li>App settings changed without a new release</li>
+          <li>Role-based access for each team member</li>
+          <li>Instant alerts for new bookings and SOS</li>
+        </ul></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="head rv"><div><span class="eyebrow">UNDER THE HOOD</span><h2 class="anton">Built for the<br><em>real road.</em></h2></div></div>
+    <ul class="cs-eng">
+      <li class="rv"><i>01</i><span><b>One Flutter codebase</b>All three apps build from it, so a fix reaches every app at once.</span></li>
+      <li class="rv"><i>02</i><span><b>Live tracking on real phones</b>Tuned for phones whose battery savers try to stop apps in the background.</span></li>
+      <li class="rv"><i>03</i><span><b>Money on the server</b>Prices and payments are worked out by Cloud Functions, never trusted from the phone.</span></li>
+      <li class="rv"><i>04</i><span><b>Security reviewed screen by screen</b>Database rules checked for every flow. Partner documents stay private.</span></li>
+      <li class="rv"><i>05</i><span><b>Privacy built in</b>Consent and account deletion inside the app, as the stores require.</span></li>
+      <li class="rv"><i>06</i><span><b>Shipped to both stores</b>Through Google Play and App Store review, with CI builds on Codemagic.</span></li>
+    </ul>
+  </section>
+
+  <section class="block">
+    <div class="two">
+      <div class="rv">
+        <h3>MY ROLE</h3>
+        <p class="cs-text">Everything from the first sketch: product decisions, screen design, the Flutter apps, the Firebase backend, the admin tools, the store listings, and the flyers and videos that market it.</p>
+      </div>
+      <div class="rv">
+        <h3>TOOLS</h3>
+        <div class="tags"><span>Flutter</span><span>Dart</span><span>Firebase</span><span>Cloud Firestore</span><span>Cloud Functions</span><span>Node.js</span><span>Google Maps</span><span>Gemini API</span><span>Codemagic</span><span>Play Console</span><span>App Store Connect</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block contact" id="contact">
+    <span class="eyebrow rv">BUILDING SOMETHING LIKE THIS?</span>
+    <h2 class="anton rv">Let's work<br><em>together.</em></h2>
+    <p class="rv">Tell me what you're building. I usually reply within a day.</p>
+    <a class="mail rv" href="mailto:chamod@anylk.com">chamod@anylk.com</a>
+    <div class="links rv">
+      <a class="btn" href="https://www.fiverr.com/chamod_n_dev" target="_blank" rel="noopener">Hire me on Fiverr</a>
+      <a class="btn line" href="https://www.linkedin.com/in/chamodnimsara" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn line" href="/">Back to home</a>
+    </div>
+  </section>
+</main>
+
+<footer><span>© 2026 Chamod Nimsara</span><span>Made in Sri Lanka</span></footer>
+
+<script src="/site.js" defer></script>
+</body>
+</html>

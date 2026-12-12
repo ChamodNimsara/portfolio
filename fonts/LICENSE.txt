@@ -1,0 +1,6 @@
+Anton (Vernon Adams), Caveat (Impallari Type) and Manrope (Mikhail Sharanda)
+are licensed under the SIL Open Font License 1.1: https://openfontlicense.org
+Files are the latin subsets served by Google Fonts:
+  https://fonts.google.com/specimen/Anton
+  https://fonts.google.com/specimen/Caveat
+  https://fonts.google.com/specimen/Manrope
