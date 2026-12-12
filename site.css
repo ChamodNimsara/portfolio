@@ -222,13 +222,6 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8p
 .svc li::before { content: "—"; color: var(--red-hi); margin-right: 9px; }
 .svc .btn { align-self: flex-start; margin-top: auto; }
 
-/* ---------- design gallery ---------- */
-.gallery { display: grid; grid-template-columns: 1fr .8fr .5656fr .5656fr .5656fr .5656fr; gap: 14px; align-items: start; }
-.gallery a { display: block; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); transition: transform .3s, border-color .3s; }
-.gallery a:hover { transform: translateY(-4px); border-color: rgba(255,90,100,.6); }
-.gallery img { display: block; width: 100%; height: auto; }
-.gallery-note { margin-top: 12px; font-size: 13px; color: var(--dim); }
-
 /* ---------- case study page ---------- */
 .cs-hero { padding: clamp(130px, 14vw, 190px) var(--pad) clamp(60px, 8vw, 100px); background: radial-gradient(60vw 420px at 70% 0%, #5a0a12 0%, #1d070a 55%, var(--bg) 100%); }
 .cs-hero h1 { font-size: clamp(76px, 13vw, 200px); }
@@ -261,8 +254,6 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8p
 @media (max-width: 900px) {
   .svc, .cs-apps, .cs-eng { grid-template-columns: 1fr; }
   .facts { grid-template-columns: 1fr 1fr; }
-  .gallery, .shots { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--pad); gap: 12px; margin: 0 calc(-1 * var(--pad)); padding: 0 var(--pad) 10px; }
-  .gallery a { flex: 0 0 auto; height: 320px; scroll-snap-align: start; }
-  .gallery img { height: 100%; width: auto; }
+  .shots { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--pad); gap: 12px; margin: 0 calc(-1 * var(--pad)); padding: 0 var(--pad) 10px; }
   .shots figure { flex: 0 0 62vw; scroll-snap-align: start; }
 }
