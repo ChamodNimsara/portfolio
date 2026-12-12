@@ -1,0 +1,40 @@
+# Chamod Nimsara
+
+> Mobile app developer from Sri Lanka and founder of ANYLK (PVT) LTD. Builds Android and iOS apps with Flutter and Firebase from the first sketch to the store listing, then keeps them running after launch.
+
+Website: https://www.chamodnimsara.com/
+
+## What he does
+
+- Mobile apps: Flutter and Dart, one codebase for Android and iOS.
+- Backend: Firebase, Cloud Firestore, Cloud Functions on Node.js, security rules.
+- Payments: wallets, card gateways, refunds and payouts that reconcile.
+- Maps and live data: Google Maps, routing, real-time driver tracking.
+- AI features: chat assistants on the Gemini API, built into apps and websites.
+- Web: React, JavaScript and Tailwind, with Node or Python behind them.
+- Store launch: Google Play Console and App Store review, CI builds with Codemagic.
+- Design and video: flyers, posters and social media kits in English and Sinhala, short vertical promo videos.
+
+## Work
+
+- [ANYLK](https://www.anylk.com): travel app for Sri Lanka. Visitors plan a road trip with a local driver, or rent a vehicle and drive themselves. Wallet, live trip tracking and an AI assistant. Android and iOS.
+- ANYLK Partner: app for drivers and rental shops. Trip offers with the route and price up front, rental records, earnings and payouts to the bank. Android and iOS.
+- ANYLK Admin: web console for the operations team. Approvals, financials, disputes and pricing, behind fine-grained permissions. Flutter Web.
+- All three ANYLK apps come from one Flutter codebase, designed and built by Chamod.
+- [AI Chatbot](https://ai-chatbot-psi-fawn-17.vercel.app/): chat assistant on the Gemini API with file attachments, deployed on Vercel.
+- LankaZon (in progress): online marketplace with shopper, seller and admin sides. React, Tailwind, Express, MySQL.
+
+## How he works
+
+1. Understand: who uses it, where, and what can go wrong for them.
+2. Design: screens and flows first, so the build has no surprises.
+3. Build: app, backend and admin tools together, tested on real phones.
+4. Ship: store listings, reviews and release, handled end to end.
+5. Keep it alive: monitoring, fixes and new features after launch.
+
+## Contact
+
+- Email: chamod@anylk.com
+- LinkedIn: https://www.linkedin.com/in/chamodnimsara
+- GitHub: https://github.com/ChamodNimsara
+- Fiverr: https://www.fiverr.com/chamod_n_dev
