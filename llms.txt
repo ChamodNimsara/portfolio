@@ -11,7 +11,8 @@ Website: https://www.chamodnimsara.com/
 - Payments: wallets, card gateways, refunds and payouts that reconcile.
 - Maps and live data: Google Maps, routing, real-time driver tracking.
 - AI features: chat assistants on the Gemini API, built into apps and websites.
-- Web: React, JavaScript and Tailwind, with Node or Python behind them.
+- Cloudflare and SQL: Workers APIs, D1 (SQLite) and MySQL, with schemas and migrations.
+- Web: React, Preact, TypeScript and Tailwind, with Node or Python behind them.
 - Store launch: Google Play Console and App Store review, CI builds with Codemagic.
 - Design and video: flyers, posters and social media kits in English and Sinhala, short vertical promo videos.
 
@@ -29,6 +30,7 @@ Website: https://www.chamodnimsara.com/
 - ANYLK Partner: app for drivers and rental shops. Trip offers with the route and price up front, rental records, earnings and payouts to the bank. Android and iOS: [Google Play](https://play.google.com/store/apps/details?id=com.anylk.partners), [App Store](https://apps.apple.com/lk/app/anylk-partner/id6792315409).
 - ANYLK Admin: web console for the operations team. Partner approvals, bookings, disputes and app settings, with role-based access. Flutter Web.
 - All three ANYLK apps come from one Flutter codebase, designed and built by Chamod.
+- [Billekak](https://billekak.com): his own product. Free quotation, invoice and receipt maker for small businesses in Sri Lanka, in Sinhala or English, sent on WhatsApp as a PDF or image. Paid Pro plan, Google sign-in, cloud backup and an admin console. Preact and TypeScript on Cloudflare Workers with D1 (SQL). Designed, built and run by Chamod.
 - [AI Chatbot](https://ai-chatbot-psi-fawn-17.vercel.app/): chat assistant on the Gemini API with file attachments, deployed on Vercel.
 - LankaZon (in progress): online marketplace with shopper, seller and admin sides. React, Tailwind, Express, MySQL.
 

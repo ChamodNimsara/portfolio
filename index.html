@@ -31,19 +31,19 @@
   "@type": "ProfilePage",
   "url": "https://www.chamodnimsara.com/",
   "name": "Chamod Nimsara — App Developer in Sri Lanka, Founder of ANYLK",
-  "dateModified": "2026-12-13",
+  "dateModified": "2026-12-17",
   "mainEntity": {
     "@type": "Person",
     "@id": "https://www.chamodnimsara.com/#person",
     "name": "Chamod Nimsara",
     "url": "https://www.chamodnimsara.com/",
-    "image": "https://www.chamodnimsara.com/img/photo.webp",
+    "image": "https://www.chamodnimsara.com/img/chamod.webp",
     "jobTitle": "Mobile App Developer",
     "description": "Mobile app developer from Sri Lanka and founder of ANYLK. Builds Android and iOS apps with Flutter and Firebase, from design to store launch.",
     "email": "mailto:contact@chamodnimsara.com",
     "address": { "@type": "PostalAddress", "addressCountry": "LK" },
     "worksFor": { "@type": "Organization", "@id": "https://www.anylk.com/#organization", "name": "ANYLK (PVT) LTD", "url": "https://www.anylk.com" },
-    "knowsAbout": ["Flutter", "Dart", "Firebase", "Cloud Firestore", "Google Cloud Functions", "Node.js", "Android", "iOS", "Payments", "Google Maps", "Gemini API", "React", "Tailwind CSS", "Graphic design", "Video editing"],
+    "knowsAbout": ["Flutter", "Dart", "Firebase", "Cloud Firestore", "Google Cloud Functions", "Node.js", "Cloudflare Workers", "Cloudflare D1", "SQL", "TypeScript", "Preact", "Android", "iOS", "Payments", "Google Maps", "Gemini API", "React", "Tailwind CSS", "Graphic design", "Video editing"],
     "sameAs": [
       "https://www.linkedin.com/in/chamodnimsara",
       "https://github.com/ChamodNimsara",
@@ -67,9 +67,9 @@
 
 <main id="top">
   <section class="hero">
-    <div class="strip" aria-hidden="true"><span>FLUTTER</span><span>FIREBASE</span><span>CLOUD FUNCTIONS</span><span>ANDROID</span><span>iOS</span><span>PAYMENTS</span><span>MAPS</span></div>
+    <div class="strip" aria-hidden="true"><span>FLUTTER</span><span>FIREBASE</span><span>CLOUD FUNCTIONS</span><span>CLOUDFLARE</span><span>SQL</span><span>ANDROID</span><span>iOS</span><span>PAYMENTS</span><span>MAPS</span></div>
     <div class="giant anton" id="giant" aria-hidden="true">DEVELOPER</div>
-    <div class="me" id="me"><img src="img/photo.webp" alt="Chamod Nimsara" width="1022" height="1022" fetchpriority="high"></div>
+    <div class="me" id="me"><img src="img/chamod.webp" alt="Chamod Nimsara" width="1022" height="1022" fetchpriority="high"></div>
     <div class="hello">
       <i>Hello, I'm</i>
       <h1 class="anton">Chamod<br>Nimsara</h1>
@@ -110,14 +110,19 @@
 
     <div class="sub rv">ALSO BUILT</div>
     <div class="work2">
+      <a class="card wide feature rv" href="https://billekak.com" target="_blank" rel="noopener">
+        <div class="shot pic left"><img src="img/billekak_home.webp" alt="Billekak home screen with quotation, invoice, receipt and other document types" loading="lazy" width="1200" height="750"></div>
+        <div class="info"><span class="badge">NEW · LIVE</span><span class="n">04</span><h3>Billekak</h3><p>My own product for small businesses in Sri Lanka. Quotations, invoices, receipts, salary slips, price lists and more, made on a phone in Sinhala or English and sent on WhatsApp as a PDF or image. Free to use, with a paid Pro plan, Google sign-in, cloud backup and an admin console. Designed, built and run by me.</p>
+          <div class="tags"><span>Preact + TypeScript</span><span>Cloudflare Workers</span><span>D1 (SQL)</span><span>Web app</span><span>Live &#8599;</span></div></div>
+      </a>
       <a class="card wide rv" href="https://ai-chatbot-psi-fawn-17.vercel.app/" target="_blank" rel="noopener">
         <div class="shot pic"><img src="img/chatbot.webp" alt="AI chatbot home screen" loading="lazy" width="797" height="660"></div>
-        <div class="info"><span class="n">04</span><h3>AI Chatbot</h3><p>A chat assistant on the Gemini API, with file attachments. Built and deployed by me, live on Vercel.</p>
+        <div class="info"><span class="n">05</span><h3>AI Chatbot</h3><p>A chat assistant on the Gemini API, with file attachments. Built and deployed by me, live on Vercel.</p>
           <div class="tags"><span>Gemini API</span><span>Vercel</span><span>Live &#8599;</span></div></div>
       </a>
       <div class="card wide rv">
         <div class="shot pic left"><img src="img/lankazon.webp" alt="LankaZon product catalog page" loading="lazy" width="1120" height="700"></div>
-        <div class="info"><span class="badge">IN PROGRESS</span><span class="n">05</span><h3>LankaZon</h3><p>An online marketplace with shopper, seller and admin sides. The storefront and dashboards are built; payments and the rest of the back end come next.</p>
+        <div class="info"><span class="badge">IN PROGRESS</span><span class="n">06</span><h3>LankaZon</h3><p>An online marketplace with shopper, seller and admin sides. The storefront and dashboards are built; payments and the rest of the back end come next.</p>
           <div class="tags"><span>React</span><span>Tailwind</span><span>Express</span><span>MySQL</span></div></div>
       </div>
     </div>
@@ -185,10 +190,11 @@
         <h3>WHAT I DO</h3>
         <div class="skill"><b>Mobile apps</b><span>Flutter and Dart, one codebase for Android and iOS.</span></div>
         <div class="skill"><b>Backend</b><span>Firebase, Firestore, Cloud Functions on Node.js, security rules.</span></div>
+        <div class="skill"><b>Cloudflare &amp; SQL</b><span>Workers APIs, D1 (SQLite) and MySQL: schemas, migrations and fast hosting.</span></div>
         <div class="skill"><b>Payments</b><span>Wallets, card gateways, refunds and payouts that reconcile.</span></div>
         <div class="skill"><b>Maps &amp; live data</b><span>Google Maps, routing, real-time driver tracking.</span></div>
         <div class="skill"><b>AI features</b><span>Chat assistants on the Gemini API, built into apps and websites.</span></div>
-        <div class="skill"><b>Web</b><span>React, JavaScript and Tailwind, with Node or Python behind them.</span></div>
+        <div class="skill"><b>Web</b><span>React, Preact, TypeScript and Tailwind, with Node or Python behind them.</span></div>
         <div class="skill"><b>Design &amp; video</b><span>Flyers, social posts and short promo videos.</span></div>
         <div class="skill"><b>Store launch</b><span>Play Console and App Store review, CI builds with Codemagic.</span></div>
       </div>
@@ -215,6 +221,7 @@
       <a class="btn line" href="https://github.com/ChamodNimsara" target="_blank" rel="noopener">GitHub</a>
       <a class="btn line" href="https://www.fiverr.com/chamod_n_dev" target="_blank" rel="noopener">Fiverr</a>
       <a class="btn line" href="https://www.anylk.com" target="_blank" rel="noopener">anylk.com</a>
+      <a class="btn line" href="https://billekak.com" target="_blank" rel="noopener">billekak.com</a>
     </div>
   </section>
 </main>

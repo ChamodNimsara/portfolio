@@ -82,6 +82,9 @@ section.block { padding: clamp(70px, 11vw, 140px) var(--pad); border-top: 1px so
 .work2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
 .wide { display: grid; grid-template-columns: 1fr 1.05fr; }
 .wide .shot { height: auto; min-height: 250px; }
+/* the newest product spans both columns */
+.work2 .feature { grid-column: 1 / -1; grid-template-columns: 1.4fr 1fr; }
+.feature .shot { min-height: 340px; }
 .badge { align-self: flex-start; font-size: 11px; letter-spacing: .14em; padding: 4px 10px; border-radius: 999px; background: rgba(211,18,31,.16); border: 1px solid rgba(255,90,100,.5); color: var(--red-hi); margin-bottom: 10px; }
 .chat { position: absolute; inset: 26px 22px -14px; background: #0d0d0d; border: 1px solid #2a2a2a; border-radius: 16px 16px 0 0; padding: 16px 14px; display: flex; flex-direction: column; gap: 9px; box-shadow: 0 30px 60px rgba(0,0,0,.6); }
 .chat i { display: block; height: 30px; border-radius: 14px 14px 14px 4px; background: #1e1e1e; width: 68%; }
@@ -186,6 +189,8 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8p
   .pitch { margin-top: 26px; }
   .head { flex-direction: column; align-items: flex-start; }
   .work, .work2, .wide, .about, .two, .offer, .off-row { grid-template-columns: 1fr; }
+  .work2 .feature { grid-template-columns: 1fr; }
+  .feature .shot { min-height: 220px; }
   .offer li { border-right: 0; border-bottom: 1px solid var(--line); padding: 24px 22px; } .offer li:last-child { border-bottom: 0; }
   .wide .shot { height: 250px; }
   header .yr { display: none; } .burger { display: block; position: relative; z-index: 21; }
